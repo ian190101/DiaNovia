@@ -1,0 +1,6 @@
+{
+  "name": "Feliz Día Mi Amor",
+  "description": "Una pequeña sorpresa para el día de la novia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
